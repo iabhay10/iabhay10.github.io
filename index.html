@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>whoami</title>
+    <link rel="icon" type="image/png" href="logo.jpg">
+    <meta
+      name="description"
+      content="Personal portfolio website for a student Python programmer showcasing projects, skills, and contact details."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <meta property="og:title" content="Student Python Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore my Python and web projects, technical skills, and ways to connect."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="Homepage">Python Student Dev</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">ABHAY, 19</p>
+            <h1 id="hero-title">I build practical Python and web projects.</h1>
+            <p id="hero-description">
+              I am a student and Python programmer currently improving my front-end engineering
+              fundamentals with HTML, CSS, and JavaScript.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            </div>
+          </div>
+          <figure class="hero-visual">
+            <img
+              src="profile-illustration.svg"
+              alt="Abstract illustration representing coding and software projects"
+              width="420"
+              height="320"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container flow">
+          <h2 id="about-title">About</h2>
+          <p>
+            I enjoy solving real problems with code, especially in Python. I am currently focused
+            on writing cleaner frontend code, building complete projects, and preparing for
+            internships.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="container flow">
+          <h2 id="skills-title">Skills</h2>
+          <ul class="chip-list" role="list">
+            <li>Python</li>
+            <li>OOP</li>
+            <li>Data Structures</li>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript (Basics)</li>
+            <li>Git & GitHub</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container flow">
+          <h2 id="projects-title">Projects</h2>
+          <p>Selected projects with Python and web development.</p>
+          <div class="filters" role="toolbar" aria-label="Project filters">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="completed" aria-pressed="false">Completed</button>
+            <button class="filter-btn" data-filter="in-progress" aria-pressed="false">In Progress</button>
+          </div>
+          <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="container flow">
+          <h2 id="contact-title">Contact</h2>
+          <p>If you have any inquiries, please feel free to reach out. You can contact me via email at</p>
+          <ul class="contact-list" role="list">
+            <li><a id="email-link" href="#">Email</a></li>
+            <li><a id="github-link" href="#" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a id="linkedin-link" href="#" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a id="instagram-link" href="#" target="_blank" rel="noreferrer">Instagram</a></li>
+            <li><a id="unsplash-link" href="#" target="_blank" rel="noreferrer">Unsplash</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p> © <span id="year"></span> Developed with ❤️ by iabhay10. Built with HTML, CSS, and JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
